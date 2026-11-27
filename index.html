@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛЭТО 2026</title>
+
+    <link rel="icon" type="image/png" href="/image/logo.png">
+
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Шапка сайта -->
+    <div id="header-placeholder"></div>
+
+    <!-- Главный экран -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="line-top"></div>
+        <div class="line-bottom"></div>
+
+        <div class="hero-content">
+            <div class="greek-text">Дискуссионная школа</div>
+            <h1 class="main-title">ЛЭТО</h1>
+
+            <div class="subtitle-wrapper">
+                <div class="subtitle-line"></div>
+                <div class="subtitle">Искусственный интеллект<br>в креативных индустриях</div>
+                <div class="subtitle-line"></div>
+            </div>
+
+            <div class="hero-socials">
+                <span class="hero-socials-label">Мы в соцсетях:</span>
+                <div class="hero-social-icons">
+                    <a href="#" class="hero-social-link" aria-label="Telegram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.03-1.97 1.25-5.57 3.68-.53.36-1.01.54-1.43.53-.47-.01-1.38-.27-2.05-.49-.83-.27-1.49-.42-1.43-.88.03-.24.37-.49 1.02-.75 3.99-1.74 6.65-2.89 7.99-3.45 3.8-1.58 4.59-1.86 5.1-1.87.11 0 .37.03.54.17.14.12.18.28.2.45-.01.06.01.24 0 .38z" />
+                        </svg>
+                    </a>
+                    <a href="https://vk.ru/projectpolis" class="hero-social-link" aria-label="VK">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M12.785 16.241s.288-.032.436-.194c.136-.148.132-.427.132-.427s-.02-1.304.587-1.496c.598-.189 1.366 1.26 2.18 1.817.616.422 1.084.33 1.084.33l2.177-.03s1.14-.071.599-.97c-.044-.073-.314-.661-1.617-1.869-1.364-1.264-1.182-1.059.462-3.246.999-1.332 1.398-2.146 1.273-2.494-.12-.332-.856-.244-.856-.244l-2.45.015s-.182-.025-.317.056c-.132.079-.217.263-.217.263s-.39 1.037-.91 1.92c-1.096 1.86-1.534 1.96-1.713 1.842-.417-.272-.313-1.095-.313-1.678 0-1.82.276-2.578-.537-2.774-.27-.065-.468-.108-1.157-.115-.884-.009-1.633.003-2.057.21-.281.138-.498.444-.366.462.163.022.532.1.728.365.253.342.244 1.111.244 1.111s.145 2.14-.34 2.404c-.333.182-.79-.189-1.77-1.886-.501-.87-.879-1.83-.879-1.83s-.073-.178-.203-.274c-.158-.116-.378-.153-.378-.153l-2.327.015s-.35.01-.478.162c-.114.135-.009.413-.009.413s1.837 4.291 3.918 6.457c1.907 1.984 4.072 1.854 4.072 1.854h.982z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- О школе -->
+        <section id="about" class="about-section">
+            <h2 class="about-title">О школе</h2>
+            <div class="about-text-block">
+                <div class="about-text-content">
+                    <p class="about-text-description">
+                        «ЛЭТО» — образовательный интенсив с лекциями, семинарами, мастер-классами и дебатами.
+                        Четыре дня будем разбираться в теме, которая уже стала частью нашей повседневной реальности:
+                        искусственный интеллект в креативных индустриях. Где ИИ помогает, где меняет привычные процессы
+                        и что происходит на пересечении технологий и творчества?
+                    </p>
+                </div>
+            </div>
+            <p class="about-subtitle">ЛЭТО в цифрах</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="11">0</span>
+                        <span class="stat-label">лет<br>школе</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="1500">0</span>
+                        <span class="stat-label">Участников<br>за всё время</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="300">0</span>
+                        <span class="stat-label">Экспертов</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">Партнеров</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Фотоархив -->
+        <section id="photos" class="photos-section">
+            <h2 class="section-title">Фото</h2>
+            <p class="section-subtitle">История школы в фотографиях</p>
+
+            <div class="timeline-container">
+                <div class="timeline-track" id="timelineTrack">
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-96346324_218305069">
+                            <div class="timeline-photo"><img src="/image/line/2015.jpg" alt="2015"></div>
+                        </a>
+                        <div class="timeline-year">2015</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-78451519_234700110">
+                            <div class="timeline-photo"><img src="/image/line/2016.jpg" alt="2016"></div>
+                        </a>
+                        <div class="timeline-year">2016</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-96346324_247743854">
+                            <div class="timeline-photo"><img src="/image/line/2017.jpg" alt="2017"></div>
+                        </a>
+                        <div class="timeline-year">2017</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-159373713_258266091">
+                            <div class="timeline-photo"><img src="/image/line/2018.jpg" alt="2018"></div>
+                        </a>
+                        <div class="timeline-year">2018</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-159373713_267756102">
+                            <div class="timeline-photo"><img src="/image/line/2019.jpg" alt="2019"></div>
+                        </a>
+                        <div class="timeline-year">2019</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-157924389_270424629">
+                            <div class="timeline-photo"><img src="/image/line/2020.jpg" alt="2020"></div>
+                        </a>
+                        <div class="timeline-year">2020</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/@-157924389-2021?subtype=primary">
+                            <div class="timeline-photo"><img src="/image/line/2021.png" alt="2021"></div>
+                        </a>
+                        <div class="timeline-year">2021</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-78451519_283869855">
+                            <div class="timeline-photo"><img src="/image/line/2022.jpg" alt="2022"></div>
+                        </a>
+                        <div class="timeline-year">2022</div>
+                    </div>
+                    <div class="timeline-item">
+                        <a href="https://vk.ru/album-78451519_293086222">
+                            <div class="timeline-photo"><img src="/image/line/2023.jpg" alt="2023"></div>
+                        </a>
+                        <div class="timeline-year">2023</div>
+                    </div>
+                    <div class="timeline-item timeline-future">
+                        <div class="timeline-photo timeline-question"><span class="question-mark">?</span></div>
+                        <div class="timeline-year">2026</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Программа -->
+        <section class="page-hero">
+            <h1 class="page-title">Программа</h1>
+            <p class="page-subtitle">4 дня интенсивного обучения</p>
+        </section>
+
+        <section class="program-section" id="program-section">
+            <div class="program-grid">
+                <!-- День 1 -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-day-wrapper">
+                            <div class="program-day">ДЕНЬ 1</div>
+                            <div class="program-date">4 НОЯБРЯ | СРЕДА</div>
+                        </div>
+                        <div class="program-toggle">
+                            <svg class="toggle-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="program-preview">
+                        <h3 class="program-title">ЧТО ВООБЩЕ ТАКОЕ ЭТИ ВАШИ ИИ И КИ? БУДЕМ РАЗБИРАТЬСЯ В СУТИ</h3>
+                    </div>
+                    <div class="program-schedule">
+                        <div class="schedule-section-title">Образовательная часть (ВРЕМЯ ОМСКОЕ)</div>
+                        <div class="schedule-item"><span class="schedule-time">09:30 — 10:00</span><span
+                                class="schedule-text">Регистрация участников</span></div>
+                        <div class="schedule-item"><span class="schedule-time">10:00 — 10:45</span><span
+                                class="schedule-text">Торжественное открытие, приветственное слово организаторов и
+                                знакомство с программой Школы. Андрей Шпиленко (Заместитель Председателя Правительства
+                                Омской области) о
+                                стратегия развития креативных (творческих) индустрий Омской области.
+                            </span></div>
+                        <div class="schedule-item"><span class="schedule-time">10:45 — 11:30</span><span
+                                class="schedule-text">Алексей Ремыга (аспирант, старший преподаватель кафедры
+                                теоретической и прикладной лингвистики ОмГУ, со-основатель коммуникационной группы
+                                «Поле»), семинар «Дебаты: что это и как в них играть?»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">11:30 — 12:30</span><span
+                                class="schedule-text">Леонид Кусакин (руководитель Центра креативных индустрий (г.
+                                Омск)), лекция «Развитие креативных индустрий в Омской области: инструменты
+                                поддержки»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">12:30 — 13:30</span><span
+                                class="schedule-text">Антон Тамарович (руководитель Лаборатории международных трендов ИИ
+                                НИУ ВШЭ, (г. Москва)), лекция «ИИ уже умеет писать симфонии, но кому это нужно и куда
+                                это нас ведёт?»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">13:30 — 15:00</span><span
+                                class="schedule-text">Перерыв</span></div>
+                        <div class="schedule-item"><span class="schedule-time">15:00 — 18:00</span><span
+                                class="schedule-text">Жеребьёвка и работа в командах</span></div>
+                        <div class="schedule-item"><span class="schedule-time">18:00 — 20:00</span><span
+                                class="schedule-text">Дебаты</span></div>
+                        <div class="schedule-section-title">Вечерняя активность</div>
+                        <div class="schedule-item"><span class="schedule-time">21:00</span><span
+                                class="schedule-text">Неформальные дебаты кураторов в «Школе 21»</span></div>
+                    </div>
+                </div>
+
+                <!-- День 2 -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-day-wrapper">
+                            <div class="program-day">ДЕНЬ 2</div>
+                            <div class="program-date">5 НОЯБРЯ | ЧЕТВЕРГ</div>
+                        </div>
+                        <div class="program-toggle">
+                            <svg class="toggle-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="program-preview">
+                        <h3 class="program-title">КАК ИИ УЖЕ МЕНЯЕТ НАС И МИР ВОКРУГ? ОТВЕЧАЮТ УЧЁНЫЕ</h3>
+                    </div>
+                    <div class="program-schedule">
+                        <div class="schedule-section-title">Образовательная часть (ВРЕМЯ ОМСКОЕ)</div>
+                        <div class="schedule-item"><span class="schedule-time">10:30 — 11:30</span><span
+                                class="schedule-text">Мира Кармышакова (клинический психолог, конгнитивно-поведенческий
+                                терапевт), семинар «Креативность под давлением: как ИИ меняет тревогу творца»</span>
+                        </div>
+                        <div class="schedule-item"><span class="schedule-time">11:30 — 12:30</span><span
+                                class="schedule-text">Ярослав Загородников (аспирант, DevRel в финтех-сфере), лекция
+                                «Агентизация исследований без нейрослопа: говорим об ответственности и доступных
+                                инструментах»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">12:30 — 13:30</span><span
+                                class="schedule-text">Кирилл Добронравов (кандидат философских наук, доцент Тюменского
+                                государственного университета), лекция «Экзистенциальный аспект влияния ИИ на
+                                культуру»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">13:30 — 15:00</span><span
+                                class="schedule-text">Перерыв</span></div>
+                        <div class="schedule-item"><span class="schedule-time">15:00 — 18:00</span><span
+                                class="schedule-text">Жеребьёвка и работа в командах</span></div>
+                        <div class="schedule-item"><span class="schedule-time">18:00 — 20:00</span><span
+                                class="schedule-text">Дебаты</span></div>
+                        <div class="schedule-section-title">Вечерняя активность</div>
+                        <div class="schedule-item"><span class="schedule-time">21:00</span><span
+                                class="schedule-text">Экскурсия «Вечерний Омск» от Юлии Петровой и проекта
+                                «Омскгид»</span></div>
+                    </div>
+                </div>
+
+                <!-- День 3 -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-day-wrapper">
+                            <div class="program-day">ДЕНЬ 3</div>
+                            <div class="program-date">6 НОЯБРЯ | ПЯТНИЦА</div>
+                        </div>
+                        <div class="program-toggle">
+                            <svg class="toggle-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="program-preview">
+                        <h3 class="program-title">КАК (ПРИ)МЕНЯЕТСЯ ИИ В РАЗНЫХ (КРЕАТИВНЫХ) ИНДУСТРИЯХ?</h3>
+                    </div>
+                    <div class="program-schedule">
+                        <div class="schedule-section-title">Образовательная часть (ВРЕМЯ ОМСКОЕ)</div>
+                        <div class="schedule-item"><span class="schedule-time">10:30 — 11:30</span><span
+                                class="schedule-text">Валерий Гейко (техногуманитарий, аспирант, со-основатель
+                                коммуникационной группы «Поле» и маркетинговой команды «Поток»), семинар «Адаптация в
+                                эпоху ИИ»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">11:30 — 12:30</span><span
+                                class="schedule-text">Даниил Болотский (руководитель маркетинга в топ-10 майнинговой
+                                компании мира), лекция «Мертвеет ли интернет: как меняется диджитал-рынок в эпоху
+                                ИИ»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">12:30 — 13:30</span><span
+                                class="schedule-text">Александр Кремер (советник ректора СИБИТ по искусственному
+                                интеллекту), лекция «Нечестное преимущество: как ИИ меняет образование — взгляд изнутри
+                                вуза»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">13:30 — 15:00</span><span
+                                class="schedule-text">Перерыв</span></div>
+                        <div class="schedule-item"><span class="schedule-time">15:00 — 18:00</span><span
+                                class="schedule-text">Жеребьёвка и работа в командах</span></div>
+                        <div class="schedule-item"><span class="schedule-time">18:00 — 20:00</span><span
+                                class="schedule-text">Дебаты</span></div>
+                        <div class="schedule-section-title">Вечерняя активность</div>
+                        <div class="schedule-item"><span class="schedule-time">21:00</span><span
+                                class="schedule-text">Квиз про ИИ в КИ от Артёма Окунева и «Давай Покрепче» в
+                                пространстве «Бумага»</span></div>
+                    </div>
+                </div>
+
+                <!-- День 4 -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-day-wrapper">
+                            <div class="program-day">ДЕНЬ 4</div>
+                            <div class="program-date">7 НОЯБРЯ | СУББОТА</div>
+                        </div>
+                        <div class="program-toggle">
+                            <svg class="toggle-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="program-preview">
+                        <h3 class="program-title">КАК РАБОТАЮТ ЛЮДИ В СФЕРАХ ИИ И КИ. И ЧЕГО ОНИ БОЯТЬСЯ</h3>
+                    </div>
+                    <div class="program-schedule">
+                        <div class="schedule-section-title">Образовательная часть (ВРЕМЯ ОМСКОЕ)</div>
+                        <div class="schedule-item"><span class="schedule-time">10:30 — 11:30</span><span
+                                class="schedule-text">Мария Адоевская (психолог, внештатный корреспондент NGS55.RU),
+                                семинар «Искусственный интеллект в психологии: одна из самых неоднозначных тем в
+                                исследованиях?»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">11:30 — 12:30</span><span
+                                class="schedule-text">Никита Груздев (аспирант, инженер-исследователь в Институте
+                                математики им. С.Л. Соболева), лекция «Как ИИ уже заменяет своих создателей?»</span>
+                        </div>
+                        <div class="schedule-item"><span class="schedule-time">12:30 — 13:30</span><span
+                                class="schedule-text">Екатерина Кобзева (Старший редактор в команде развития технобренда
+                                YADRO), лекция «Меня заменит нейросеть: что делает гуманитарий в технологической
+                                компании»</span></div>
+                        <div class="schedule-item"><span class="schedule-time">13:30 — 15:00</span><span
+                                class="schedule-text">Перерыв</span></div>
+                        <div class="schedule-item"><span class="schedule-time">15:00 — 17:00</span><span
+                                class="schedule-text">Правила финальной игры и подготовка</span></div>
+                        <div class="schedule-item"><span class="schedule-time">17:00 — 19:00</span><span
+                                class="schedule-text">Финальная игра</span></div>
+                        <div class="schedule-item"><span class="schedule-time">19:00 — 20:00</span><span
+                                class="schedule-text">Итоги школы и обратная связь в командах</span></div>
+                        <div class="schedule-section-title">Вечерняя активность</div>
+                        <div class="schedule-item"><span class="schedule-time">21:00</span><span
+                                class="schedule-text">Вечеринка-закрытие</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Эксперты -->
+        <section class="page-hero">
+            <h1 class="page-title">Эксперты</h1>
+        </section>
+
+        <section class="experts-section" id="experts-section">
+            <div class="experts-grid">
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/1.png" alt="Алексей Ремыга"></div>
+                    <h3 class="expert-name">Алексей Ремыга</h3>
+                    <p class="expert-role">Аспирант, старший преподаватель кафедры теоретической и прикладной
+                        лингвистики ОмГУ, сооснователь КГ «Поле»</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/1.1.png" alt="Леонид Кусакин"></div>
+                    <h3 class="expert-name">Леонид Кусакин</h3>
+                    <p class="expert-role">Руководитель «Центра креативных индустрий (г. Омск)»</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/2.png" alt="Антон Тамарович"></div>
+                    <h3 class="expert-name">Антон Тамарович</h3>
+                    <p class="expert-role">Руководитель Лаборатории международных трендов ИИ НИУ ВШЭ</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/3.png" alt="Мира Кармышакова"></div>
+                    <h3 class="expert-name">Мира Кармышакова</h3>
+                    <p class="expert-role">Клинический психолог, конгнитивно-поведенческий терапевт</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/4.jpg" alt="Ярослав Загородников"></div>
+                    <h3 class="expert-name">Ярослав Загородников</h3>
+                    <p class="expert-role">Аспирант, DevRel в фин-тех сфере</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/5.png" alt="Кирилл Добронравов"></div>
+                    <h3 class="expert-name">Кирилл Добронравов</h3>
+                    <p class="expert-role">Кандидат философских наук, доцент Тюменского государственного университета
+                    </p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/6.png" alt="Валерий Гейко"></div>
+                    <h3 class="expert-name">Валерий Гейко</h3>
+                    <p class="expert-role">Аспирант, сооснователь КГ «Поле» и маркетинговой команды «Поток»,
+                        техногуманитарий</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/7.png" alt="Даниил Болотский"></div>
+                    <h3 class="expert-name">Даниил Болотский</h3>
+                    <p class="expert-role">Руководитель маркетинга в топ-10 майнинговой компании мира</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/7.1.png" alt="Александр Кремер"></div>
+                    <h3 class="expert-name">Александр Кремер</h3>
+                    <p class="expert-role">Советник ректора СИБИТ по искусственному интеллекту (г. Омск)</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/8.png" alt="Мария Адоевская"></div>
+                    <h3 class="expert-name">Мария Адоевская</h3>
+                    <p class="expert-role">Психолог, внештатный корреспондент NGS55.RU</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/9.png" alt="Никита Груздев"></div>
+                    <h3 class="expert-name">Никита Груздев</h3>
+                    <p class="expert-role">Инженер-исследователь в Институте математики им. С.Л. Соболева</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/experts/10.png" alt="Екатерина Кобзева"></div>
+                    <h3 class="expert-name">Екатерина Кобзева</h3>
+                    <p class="expert-role">Старший редактор в команде развития технобренда «YADRO»</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Кураторы -->
+        <section class="page-hero">
+            <h1 class="page-title">Кураторы команд</h1>
+        </section>
+
+        <section class="experts-section" id="curators-section">
+            <div class="experts-grid">
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/1.png" alt="Владислава Сенина"></div>
+                    <h3 class="expert-name">Владислава Сенина</h3>
+                    <p class="expert-role">Project-менеджер в STAFF BROTHERS</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/2.png" alt="Богдан Рехвиашвили"></div>
+                    <h3 class="expert-name">Богдан Рехвиашвили</h3>
+                    <p class="expert-role">Главный специалист в отделе по связям с некоммерческими организациями в РЦСО
+                    </p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/3.png" alt="Мария Адоевская"></div>
+                    <h3 class="expert-name">Мария Адоевская</h3>
+                    <p class="expert-role">Психолог, внештатный корреспондент NGS55.RU</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/4.png" alt="Никита Каге"></div>
+                    <h3 class="expert-name">Никита Каге</h3>
+                    <p class="expert-role">Лид беттингового направления аналитики в лотерейном бизнесе</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/5.png" alt="Полина Бабич"></div>
+                    <h3 class="expert-name">Полина Бабич</h3>
+                    <p class="expert-role">Интерьерный и ландшафтный дизайнер студии IKONDESIGN, 3D-художник, поэтесса
+                    </p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/6.png" alt="Вячеслав Мальцев"></div>
+                    <h3 class="expert-name">Вячеслав Мальцев</h3>
+                    <p class="expert-role">Специалист в сфере государственных закупок и торгов</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/7.png" alt="Дмитрий Городецкий"></div>
+                    <h3 class="expert-name">Дмитрий Городецкий</h3>
+                    <p class="expert-role">Со-основатель ИТ-компании «Веб 2.80», аспирант, эксперт по распределенным
+                        системам управления базами данных</p>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-photo"><img src="/image/curators/8.png" alt="Кирилл Сапрыгин"></div>
+                    <h3 class="expert-name">Кирилл Сапрыгин</h3>
+                    <p class="expert-role">Операционный руководитель юридического сервиса destralegal.ru</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Организаторы -->
+        <section class="organizers-section" id="organizers-section">
+            <h2 class="section-title">Организаторы</h2>
+
+            <div class="organizers-tabs">
+                <button class="tab-btn active" data-tab="direction1">Программный комитет</button>
+                <button class="tab-btn" data-tab="direction2">Организационный комитет</button>
+                <button class="tab-btn" data-tab="direction3">Технический комитет</button>
+                <button class="tab-btn" data-tab="direction4">Медийный комитет</button>
+            </div>
+
+            <div class="tab-content active" id="direction1">
+                <div class="organizers-grid">
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Remyga_Aleksey_Anatolevich.png"
+                                alt="Алексей Ремыга"></div>
+                        <h3 class="organizer-name">Алексей Ремыга</h3>
+                        <p class="organizer-role">Куратор образовательной программы</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Barmin.png" alt="Бармин Иван"></div>
+                        <h3 class="organizer-name">Бармин Иван</h3>
+                        <p class="organizer-role">Лидер программного комитета</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Leonenko.png" alt="Леоненко Мария">
+                        </div>
+                        <h3 class="organizer-name">Леоненко Мария</h3>
+                        <p class="organizer-role">Менеджер по работе с экспертами</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Savinykh.png" alt="Савиных Кристина">
+                        </div>
+                        <h3 class="organizer-name">Савиных Кристина</h3>
+                        <p class="organizer-role">Менеджер по работе с экспертами</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Safronova_Aleksandra_Alekseevna.png"
+                                alt="Сафронова Александра"></div>
+                        <h3 class="organizer-name">Сафронова Александра</h3>
+                        <p class="organizer-role">Менеджер по работе с экспертами</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="direction2">
+                <div class="organizers-grid">
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Mazanova_Arina.png"
+                                alt="Мазанова Арина"></div>
+                        <h3 class="organizer-name">Мазанова Арина</h3>
+                        <p class="organizer-role">Лидер организационного комитета</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Ertman_Anastasiya_Vyacheslavovna.png"
+                                alt="Эртман Анастасия"></div>
+                        <h3 class="organizer-name">Эртман Анастасия</h3>
+                        <p class="organizer-role">Менеджер-организатор</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Spirova_Mariya_Sergeevna.jpg"
+                                alt="Спирова Мария"></div>
+                        <h3 class="organizer-name">Спирова Мария</h3>
+                        <p class="organizer-role">Менеджер-организатор</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Guseletova_Ekaterina_Evgenievna.png"
+                                alt="Гуселетова Екатерина"></div>
+                        <h3 class="organizer-name">Гуселетова Екатерина</h3>
+                        <p class="organizer-role">Менеджер-организатор</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Jakina.png" alt="Жакина Динара"></div>
+                        <h3 class="organizer-name">Жакина Динара</h3>
+                        <p class="organizer-role">Менеджер-организатор</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="direction3">
+                <div class="organizers-grid">
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Korotkevich_Bogdan_Ivanovich.png"
+                                alt="Короткевич Богдан"></div>
+                        <h3 class="organizer-name">Короткевич Богдан</h3>
+                        <p class="organizer-role">Лидер технического комитета</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Nikita_Sergeevich_Zotov.png"
+                                alt="Зотов Никита"></div>
+                        <h3 class="organizer-name">Зотов Никита</h3>
+                        <p class="organizer-role">Технический специалист</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Nurmagambetov_Ruslan_Galmovich.png"
+                                alt="Нурмагамбетов Руслан"></div>
+                        <h3 class="organizer-name">Нурмагамбетов Руслан</h3>
+                        <p class="organizer-role">Технический специалист</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Menshikov_Aleksey_Evgenievich.png"
+                                alt="Меньшиков Алексей"></div>
+                        <h3 class="organizer-name">Меньшиков Алексей</h3>
+                        <p class="organizer-role">Технический специалист</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="direction4">
+                <div class="organizers-grid">
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Myakisheva_Vladislava_Sergeevna.png"
+                                alt="Мякишева Владислава"></div>
+                        <h3 class="organizer-name">Мякишева Владислава</h3>
+                        <p class="organizer-role">Лидер медиа-блока</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Kozina_Veronika_Sergeevna.png"
+                                alt="Козина Вероника"></div>
+                        <h3 class="organizer-name">Козина Вероника</h3>
+                        <p class="organizer-role">Контент-менеджер</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Lyamina_Viktoriya_Andreevna.jpg"
+                                alt="Лямина Виктория"></div>
+                        <h3 class="organizer-name">Лямина Виктория</h3>
+                        <p class="organizer-role">Контент-менеджер</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Badanov_Anjil_Bavrovich.jpg"
+                                alt="Баданов Анжил"></div>
+                        <h3 class="organizer-name">Баданов Анжил</h3>
+                        <p class="organizer-role">Контент-менеджер</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Grekov_Nikolay.jpg"
+                                alt="Греков Николай"></div>
+                        <h3 class="organizer-name">Греков Николай</h3>
+                        <p class="organizer-role">Разработчик сайта</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Marchenko_Aleksandra.png"
+                                alt="Марченко Александра"></div>
+                        <h3 class="organizer-name">Марченко Александра</h3>
+                        <p class="organizer-role">Дизайнер</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Mun_Vladimir.png" alt="Мун Владимир">
+                        </div>
+                        <h3 class="organizer-name">Мун Владимир</h3>
+                        <p class="organizer-role">Фотограф</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Golunovskaya_Darya_Evgenievna.png"
+                                alt="Голуновская Дарья"></div>
+                        <h3 class="organizer-name">Голуновская Дарья</h3>
+                        <p class="organizer-role">Видеограф</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Tarasova_Ekaterina_Alekseevna.jpg"
+                                alt="Тарасова Екатерина"></div>
+                        <h3 class="organizer-name">Тарасова Екатерина</h3>
+                        <p class="organizer-role">Видеограф</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Romanok_Mihail_Olegovich.png"
+                                alt="Романюк Михаил"></div>
+                        <h3 class="organizer-name">Романюк Михаил</h3>
+                        <p class="organizer-role">Контент-менеджер</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Gayvan_Daniil_Mihaylovich.png"
+                                alt="Гайван Даниил"></div>
+                        <h3 class="organizer-name">Гайван Даниил</h3>
+                        <p class="organizer-role">Видеограф</p>
+                    </div>
+                    <div class="organizer-card">
+                        <div class="organizer-photo"><img src="/image/organizers/Matvievskaya_Sofya_Vladimirovna.png"
+                                alt="Матвиевская Софья"></div>
+                        <h3 class="organizer-name">Матвиевская Софья</h3>
+                        <p class="organizer-role">Контент-менеджер</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <img src="/image/logo.png" alt="ЛЭТО" class="footer-logo-img">
+                    </a>
+                    <p class="footer-description">Дискуссионная школа ЛЭТО — развиваем критическое мышление с 2015 года.
+                    </p>
+                </div>
+
+                <div class="footer-col footer-nav">
+                    <h4 class="footer-heading">Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Главная</a></li>
+                        <li><a href="#program-section">Программа</a></li>
+                        <li><a href="#experts-section">Эксперты</a></li>
+                        <li><a href="#organizers-section">Организаторы</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-contacts">
+                    <h4 class="footer-heading">Контакты</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:projectpolis@yandex.ru"><span class="footer-icon">✉</span>
+                                projectpolis@yandex.ru</a></li>
+                        <li><a href="tel:+79835655149"><span class="footer-icon">📱</span> +7 (983) 565-51-49</a></li>
+                        <li><span class="footer-icon">📍</span> Омск, ул. Ленина, 26Б</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-socials">
+                <h4 class="footer-heading">Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-link" aria-label="Telegram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.03-1.97 1.25-5.57 3.68-.53.36-1.01.54-1.43.53-.47-.01-1.38-.27-2.05-.49-.83-.27-1.49-.42-1.43-.88.03-.24.37-.49 1.02-.75 3.99-1.74 6.65-2.89 7.99-3.45 3.8-1.58 4.59-1.86 5.1-1.87.11 0 .37.03.54.17.14.12.18.28.2.45-.01.06.01.24 0 .38z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="VK">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M12.785 16.241s.288-.032.436-.194c.136-.148.132-.427.132-.427s-.02-1.304.587-1.496c.598-.189 1.366 1.26 2.18 1.817.616.422 1.084.33 1.084.33l2.177-.03s1.14-.071.599-.97c-.044-.073-.314-.661-1.617-1.869-1.364-1.264-1.182-1.059.462-3.246.999-1.332 1.398-2.146 1.273-2.494-.12-.332-.856-.244-.856-.244l-2.45.015s-.182-.025-.317.056c-.132.079-.217.263-.217.263s-.39 1.037-.91 1.92c-1.096 1.86-1.534 1.96-1.713 1.842-.417-.272-.313-1.095-.313-1.678 0-1.82.276-2.578-.537-2.774-.27-.065-.468-.108-1.157-.115-.884-.009-1.633.003-2.057.21-.281.138-.498.444-.366.462.163.022.532.1.728.365.253.342.244 1.111.244 1.111s.145 2.14-.34 2.404c-.333.182-.79-.189-1.77-1.886-.501-.87-.879-1.83-.879-1.83s-.073-.178-.203-.274c-.158-.116-.378-.153-.378-.153l-2.327.015s-.35.01-.478.162c-.114.135-.009.413-.009.413s1.837 4.291 3.918 6.457c1.907 1.984 4.072 1.854 4.072 1.854h.982z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-partners">
+                <h4 class="footer-heading">Партнёры</h4>
+                <div class="partners-grid">
+                    <div class="partner-logo"><a href="https://21-school.ru/"><img src="/image/partners/school21.png"
+                                alt="Школа 21"></a></div>
+                    <div class="partner-logo"><a href="http://nejournal.ru/"><img src="/image/partners/nj.svg"
+                                alt="NJ"></a></div>
+                    <div class="partner-logo"><a href="https://omsu.ru/"><img src="/image/partners/omgu.png"
+                                alt="ОмГУ"></a></div>
+                    <div class="partner-logo"><a href="https://skuratovcoffee.ru/"><img src="/image/partners/scur.png"
+                                alt="Skuratov Coffee"></a></div>
+                    <div class="partner-logo"><a href="https://avtoschool-vektor.ru/"><img
+                                src="/image/partners/vektor.png" alt="Вектор"></a></div>
+                    <div class="partner-logo"><a href="https://omsk.etagi.com/"><img src="/image/partners/etagi.png"
+                                alt="Этажи"></a></div>
+                    <div class="partner-logo"><a href="https://mega.ru/"><img src="/image/partners/mega.png"
+                                alt="Мега"></a></div>
+                    <div class="partner-logo"><a href="https://bumaga-gallery.orgs.biz/"><img
+                                src="/image/partners/bumaga.png" alt="Бумага"></a></div>
+                    <div class="partner-logo"><a href="https://omskgid.ru/"><img src="/image/partners/gid.png"
+                                alt="Омскгид"></a></div>
+                    <div class="partner-logo"><a href="https://davaipokrepche.ru/"><img
+                                src="/image/partners/pokrepche.jpeg" alt="Давай покрепче"></a></div>
+                    <div class="partner-logo"><a href="https://t.me/remygaaa"><img src="/image/partners/pole.png"
+                                alt="Поле"></a></div>
+                    <div class="partner-logo"><a href="https://skifmusic.ru/"><img src="/image/partners/skifmusic.jpg"
+                                alt="skifmusic"></a></div>
+                    <div class="partner-logo"><a href="https://xn---55-9cdulgg0aog6b.xn--p1ai/company/creative/"><img src="/image/partners/cki.png" style="max-width: 90%;"
+                                alt="cki"></a></div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left"></div>
+                <p class="footer-copy">© 2026 Школа ЛЭТО. Все права защищены.</p>
+                <p class="footer-credits">
+                    Сайт создан <a href="https://github.com/N-Grek" target="_blank" rel="noopener"> → этим человеком
+                        :)</a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-ornament"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
